@@ -1,0 +1,9 @@
+{
+  "name": "AnimesFHD",
+  "iconUrl": "https://animesfhd.net/stremio/logo.png",
+  "description": "Extensão oficial do AnimesFHD para o CloudStream.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/plugins.json"
+  ]
+}
