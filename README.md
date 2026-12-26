@@ -1,6 +1,6 @@
 # AnimesFHD para CloudStream
 
-Extensão oficial do [AnimesFHD](https://animesfhd.net) para o [CloudStream](https://github.com/recloudstream/cloudstream): animes legendados e dublados em português (PT-BR).
+Extensão oficial do [AnimesFHD](https://animesfhd.org) para o [CloudStream](https://github.com/recloudstream/cloudstream): animes legendados e dublados em português (PT-BR).
 
 ## Adicionar no CloudStream
 

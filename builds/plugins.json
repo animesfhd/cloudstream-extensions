@@ -1,8 +1,8 @@
 [
   {
-    "iconUrl": "https://animesfhd.net/stremio/logo.png",
-    "fileHash": "sha256-22832e91fddbe95986a26f067d944aa764c2c5bebd77e000d5809fd6d50e2d7f",
-    "fileSize": 33687,
+    "iconUrl": "https://animesfhd.org/stremio/logo.png",
+    "fileHash": "sha256-e16bbde7886eb037c3c5fa479d0f025247d7e1be1c7e96c8e67babc1ce15571d",
+    "fileSize": 33686,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/animesfhd/cloudstream-extensions",
     "status": 1,
@@ -14,7 +14,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "AnimesFHD",
     "url": "https://raw.githubusercontent.com/animesfhd/cloudstream-extensions/main/builds/AnimesFHD.cs3",
     "name": "AnimesFHD",

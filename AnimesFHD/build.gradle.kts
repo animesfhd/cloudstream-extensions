@@ -1,5 +1,5 @@
 // Use an integer for version numbers
-version = 2
+version = 3
 
 cloudstream {
     description = "Animes legendados e dublados em português (PT-BR) pelo AnimesFHD."
@@ -16,5 +16,5 @@ cloudstream {
 
     tvTypes = listOf("Anime", "AnimeMovie")
     language = "pt-br"
-    iconUrl = "https://animesfhd.net/stremio/logo.png"
+    iconUrl = "https://animesfhd.org/stremio/logo.png"
 }
